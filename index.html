@@ -1,0 +1,174 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Non-Profit Organization</title>
+
+    <!-- Internal CSS -->
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f7f7f7;
+            color: #333;
+        }
+
+        /* Header */
+        header {
+            background: #2c7a7b;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background: #225e5f;
+            padding: 10px 0;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 20px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        /* Sections */
+        section {
+            padding: 50px 20px;
+            max-width: 1100px;
+            margin: auto;
+            background: white;
+            margin-top: 20px;
+            border-radius: 8px;
+        }
+
+        h2 {
+            color: #2c7a7b;
+        }
+
+        /* Mission */
+        .mission {
+            text-align: center;
+            line-height: 1.8;
+        }
+
+        /* Events */
+        .events ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .events li {
+            background: #e6f4f1;
+            padding: 15px;
+            margin: 10px 0;
+            border-left: 5px solid #2c7a7b;
+            border-radius: 5px;
+        }
+
+        /* Volunteer & Donate Cards */
+        .flex-container {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: #e6f4f1;
+            flex: 1;
+            min-width: 260px;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        .button {
+            display: inline-block;
+            background: #2c7a7b;
+            color: white;
+            padding: 10px 20px;
+            margin-top: 15px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .button:hover {
+            background: #225e5f;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #2c7a7b;
+            color: white;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Helping Hands Non-Profit Organization</h1>
+        <p>Together we can make a difference.</p>
+    </header>
+
+    <nav>
+        <a href="#mission">Mission</a>
+        <a href="#events">Events</a>
+        <a href="#donate">Donate</a>
+        <a href="#volunteer">Volunteer</a>
+    </nav>
+
+    <!-- Mission Section -->
+    <section id="mission" class="mission">
+        <h2>Our Mission</h2>
+        <p>
+            Helping Hands is dedicated to improving the lives of individuals and communities 
+            through education, outreach, and support services. We strive to empower people 
+            with the tools and opportunities they need to thrive.
+        </p>
+    </section>
+
+    <!-- Events Section -->
+    <section id="events" class="events">
+        <h2>Upcoming Events</h2>
+        <ul>
+            <li><strong>March 12:</strong> Community Cleanup Day</li>
+            <li><strong>April 5:</strong> Food Drive for Local Families</li>
+            <li><strong>May 20:</strong> Charity 5K Run & Walk</li>
+        </ul>
+    </section>
+
+    <!-- Donate & Volunteer Section -->
+    <section class="flex-container">
+        
+        <!-- Donate -->
+        <div class="card" id="donate">
+            <h2>Make a Donation</h2>
+            <p>Your generous contribution helps us continue serving communities in need.</p>
+            <a href="#" class="button">Donate Now</a>
+        </div>
+
+        <!-- Volunteer -->
+        <div class="card" id="volunteer">
+            <h2>Volunteer With Us</h2>
+            <p>Join our team and help support our mission through hands-on involvement.</p>
+            <a href="#" class="button">Sign Up</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2025 Helping Hands Non-Profit Organization</p>
+    </footer>
+
+</body>
+</html>
